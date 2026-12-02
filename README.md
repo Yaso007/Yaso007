@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="assets/header.gif" width="100%" alt="Animated coding header" />
+<!-- Previous header (kept for rollback): <img src="assets/header.gif" width="100%" alt="Animated coding header" /> -->
+<img src="assets/header-neobrutalism.gif" width="100%" alt="Animated neobrutalist banner reading BUILD. SHIP. with a rotating Y7 badge" />
 
 <img src="assets/hero.svg" width="100%" alt="Yashop Mukhia — Software Engineer, Full-Stack Developer and AI/ML enthusiast" />
 
