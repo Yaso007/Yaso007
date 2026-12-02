@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Yashop Mukhia — Software Engineer</title>
+  <desc id="heroDesc">Neobrutalist name card. Yashop Mukhia, Software Engineer, Full-Stack Developer and AI/ML enthusiast.</desc>
+
+  <defs>
+    <pattern id="heroDots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.4" fill="#111111" opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <!-- dotted paper background -->
+  <rect width="1200" height="340" fill="#FFF4D6"/>
+  <rect width="1200" height="340" fill="url(#heroDots)"/>
+
+  <!-- hard shadow + card -->
+  <rect x="26" y="26" width="1148" height="300" fill="#111111"/>
+  <rect x="14" y="14" width="1148" height="300" fill="#FFD43B" stroke="#111111" stroke-width="10"/>
+
+  <!-- eyebrow -->
+  <rect x="48" y="46" width="252" height="34" fill="#111111"/>
+  <text x="62" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="4" fill="#FFD43B">HELLO, WORLD_</text>
+
+  <!-- name with hard offset shadow -->
+  <text x="54" y="181" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="80" font-weight="900" letter-spacing="-1" fill="#FF5DA2">YASHOP MUKHIA</text>
+  <text x="46" y="173" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="80" font-weight="900" letter-spacing="-1" fill="#111111">YASHOP MUKHIA</text>
+
+  <!-- role bar -->
+  <rect x="44" y="201" width="704" height="50" fill="#111111"/>
+  <text x="64" y="233" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#FFF4D6">SOFTWARE ENGINEER  /  FULL-STACK  /  AI + ML</text>
+
+  <!-- bottom tagline -->
+  <text x="48" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#111111">SCALABLE SYSTEMS  //  CLEAN CODE  //  REAL IMPACT</text>
+
+  <!-- build / ship sticker -->
+  <g transform="rotate(-6 972 150)">
+    <rect x="858" y="84" width="248" height="152" fill="#111111"/>
+    <rect x="848" y="74" width="248" height="152" fill="#4DE1FF" stroke="#111111" stroke-width="8"/>
+    <text x="972" y="130" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="40" font-weight="900" fill="#111111">BUILD</text>
+    <text x="972" y="170" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="40" font-weight="900" letter-spacing="1" fill="#111111">SHIP</text>
+    <rect x="886" y="186" width="172" height="24" fill="#111111"/>
+    <text x="972" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#4DE1FF">LEARN / REPEAT</text>
+  </g>
+</svg>

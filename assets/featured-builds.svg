@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="04 — FEATURED BUILDS">
+  <title>04 — FEATURED BUILDS</title>
+
+  <!-- accent hard shadow -->
+  <rect x="16" y="16" width="1176" height="76" fill="#FF8A3D"/>
+  <!-- card -->
+  <rect x="8" y="8" width="1176" height="76" fill="#FFF4D6" stroke="#111111" stroke-width="6"/>
+
+  <!-- number block -->
+  <rect x="26" y="18" width="52" height="56" fill="#111111"/>
+  <text x="52" y="57" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="26" font-weight="900" fill="#FF8A3D">04</text>
+
+  <!-- label -->
+  <text x="96" y="57" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="40" font-weight="900" letter-spacing="2" fill="#111111">FEATURED BUILDS</text>
+
+  <!-- rule + end cap -->
+  <rect x="590" y="46" width="546" height="8" fill="#111111"/>
+  <rect x="1148" y="36" width="24" height="24" fill="#FF8A3D" stroke="#111111" stroke-width="4"/>
+</svg>

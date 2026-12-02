@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">Let's build something great</title>
+  <desc id="footerDesc">Call to action card pointing to github.com/Yaso007.</desc>
+
+  <defs>
+    <pattern id="footerDots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.4" fill="#111111" opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" fill="#FFF4D6"/>
+  <rect width="1200" height="240" fill="url(#footerDots)"/>
+
+  <rect x="26" y="26" width="1148" height="204" fill="#111111"/>
+  <rect x="14" y="14" width="1148" height="204" fill="#FFF4D6" stroke="#111111" stroke-width="10"/>
+
+  <text x="48" y="100" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900" letter-spacing="-1" fill="#111111">LET'S BUILD</text>
+  <text x="53" y="176" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900" letter-spacing="-1" fill="#FF5DA2">SOMETHING GREAT.</text>
+  <text x="48" y="176" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900" letter-spacing="-1" fill="#111111">SOMETHING GREAT.</text>
+
+  <text x="48" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#111111">NO FLUFF. JUST SHIPPING.</text>
+
+  <g transform="rotate(4 972 120)">
+    <rect x="806" y="64" width="330" height="110" fill="#111111"/>
+    <rect x="796" y="54" width="330" height="110" fill="#4DE1FF" stroke="#111111" stroke-width="8"/>
+    <text x="961" y="123" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="42" font-weight="900" fill="#111111">SAY HI ↗</text>
+  </g>
+
+  <text x="972" y="204" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#111111">GITHUB.COM/YASO007</text>
+</svg>
